@@ -1,0 +1,3 @@
+set -xe
+
+gcc -Wall -Wextra main.c bitvector.c othello.c util.c -o othello && ./othello
